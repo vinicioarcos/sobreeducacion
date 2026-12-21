@@ -1,0 +1,17 @@
+
+="",="(1)",="(2)",="(3)"
+="",="U_Overeducation_Title",="U_Overeducation_RM",="U_Overeducation_Mode"
+
+="1.Overeducation_Title",="-0.16318***",="",=""
+="",="(0.00951)",="",=""
+
+="1.Overeducation_RM",="",="-0.19362***",=""
+="",="",="(0.01084)",=""
+
+="1.Overeducation_Mode",="",="",="-0.10444***"
+="",="",="",="(0.00977)"
+
+="N",="18221",="18221",="18221"
+
+="Standard errors in parentheses"
+="* p<0.10, ** p<0.05, *** p<0.01"

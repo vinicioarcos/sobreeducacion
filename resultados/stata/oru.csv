@@ -1,0 +1,19 @@
+
+="",="(1)"
+="",="lIncome_real"
+
+="Schooling_Required",="0.09170***"
+="",="(0.01522)"
+
+="Years_Overeducation",="0.04456***"
+="",="(0.01593)"
+
+="Years_Undereducation",="-0.04302**"
+="",="(0.01890)"
+
+="N",="40522"
+="N_sub",="18221.00000"
+="r2",="0.48489"
+
+="Standard errors in parentheses"
+="* p<0.10, ** p<0.05, *** p<0.01"

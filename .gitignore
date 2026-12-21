@@ -1,0 +1,6 @@
+datos/raw/*
+!datos/raw/.gitkeep
+datos/processed/*
+!datos/processed/.gitkeep
+__pycache__/
+*.log
