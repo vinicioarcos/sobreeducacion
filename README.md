@@ -2,7 +2,7 @@
 
 Paquete de replicación de la versión revisada del artículo *Sobreeducación y brechas salariales entre trabajadores con título de educación superior en Ecuador: evidencia de la ENEMDU 2025*.
 
-DOI de Zenodo: **[se completará al publicar la primera versión]**
+DOI de Zenodo (versión v1.0-rae-r1): [10.5281/zenodo.25498294](https://doi.org/10.5281/zenodo.25498294). DOI de concepto (apunta siempre a la última versión): [10.5281/zenodo.25498293](https://doi.org/10.5281/zenodo.25498293).
 
 ## Contenido
 
